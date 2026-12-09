@@ -14,8 +14,8 @@
 
 <br />
 
-[🚀 **Live Demo**](https://your-deployment-url.vercel.app) &nbsp;•&nbsp; 
-[✨ **Features**](#-features) &nbsp;•&nbsp; 
+[🚀 **Live Demo**](https://md-parser-studio.vercel.app/) &nbsp;•&nbsp; 
+[✨ **Features**](#features) &nbsp;•&nbsp; 
 [⚡ **Quick Start**](#-getting-started) &nbsp;•&nbsp; 
 [🛠️ **Tech Stack**](#%EF%B8%8F-built-with) &nbsp;•&nbsp; 
 [🗺️ **Roadmap**](#%EF%B8%8F-roadmap)
@@ -123,7 +123,7 @@ Follow these steps to run MD Studio locally on your computer.
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/MD_Parser.git
+   git clone https://github.com/Omi-nox/MD_Parser_project.git
    cd MD_Parser
    ```
 
